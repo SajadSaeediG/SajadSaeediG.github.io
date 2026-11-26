@@ -87,6 +87,7 @@
   type: journal
   year: 2025
   topic: "fpsp"
+  highlight: "Tightly-Coupled Visual Inertial Odometry"
 
 - title: "FG-PE: Factor-graph Approach for Multi-robot Pursuit-Evasion"
   image: fgpe_ras_2025.jpg
