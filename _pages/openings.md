@@ -75,6 +75,8 @@ The PhD candidate will address three core algorithmic and systems-level challeng
 3. **Environmental Policy Makers:** Demonstrates pathways toward lower-carbon, efficient automated building sites, reducing material damage and energy footprint (HSE, UKRI Green Construction).
 
 ---
+---
+---
 
 ### Important Funding and Application Guidelines (CDT Guidelines 2027–28)
 
