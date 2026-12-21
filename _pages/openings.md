@@ -6,9 +6,9 @@ sitemap: false
 permalink: /vacancies
 ---
 
-# Four Open PhD Positions (Two EULA PHD Positions + Two EPSRC CDT Position)
+# Four Open PhD Positions (Two EULA PHD Positions + Two EPSRC CDT Positions)
 
-We are currently recruiting PhD students for fully funded research opportunities within our lab and collaborating UCL departments. Below are details for two positions funded under the **UCL EPSRC Doctoral Landscape Award (UELA)**, and one position funded under the **EPSRC CDT in Cyber-Physical Risk**.
+We are currently recruiting PhD students for fully funded research opportunities within our lab and collaborating UCL departments. Below are details for two positions funded under the **UCL EPSRC Doctoral Landscape Award (UELA)**, and two positions funded under the **EPSRC CDT in Cyber-Physical Risk**.
 
 ---
 
@@ -76,7 +76,7 @@ The PhD candidate will address three core algorithmic and systems-level challeng
 
 ---
 
-### Key Application Details and CDT Guidelines
+### Important Funding and Application Guidelines (CDT Guidelines 2027–28)
 
 * **Application Deadline:** **31 January 2027 at 23:59 (UK Time)**.
   > *Note:* UCL is closed over the Christmas break with no email support available. <!-- Applicants are strongly advised to submit their application and ensure referee responses are received by **16 December 2026**. -->
