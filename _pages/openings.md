@@ -6,7 +6,7 @@ sitemap: false
 permalink: /vacancies
 ---
 
-# Open PhD Positions (2 EULA PHD Positions + 1 EPSRC CDT Position)
+# Four Open PhD Positions (Two EULA PHD Positions + Two EPSRC CDT Position)
 
 We are currently recruiting PhD students for fully funded research opportunities within our lab and collaborating UCL departments. Below are details for two positions funded under the **UCL EPSRC Doctoral Landscape Award (UELA)**, and one position funded under the **EPSRC CDT in Cyber-Physical Risk**.
 
@@ -17,7 +17,7 @@ We are currently recruiting PhD students for fully funded research opportunities
 * **Funding and Value:** Fully funded 4-year PhD studentship (covers Home tuition fees, research costs/RTSG, and a living stipend estimated at **~£26,022/year**).
 * **Eligibility:** **Home Fee Status candidates only** (as designated in the project specifications).
 * **Application Deadline:** **8 January 2027 at 12:00 noon (UK Time)**.
-  > *Note:* UCL is closed over the Christmas break with no email support available. Applicants are strongly advised to submit their application and ensure referee responses are received by **16 December 2026**.
+  > *Note:* UCL is closed over the Christmas break with no email support available. <!-- Applicants are strongly advised to submit their application and ensure referee responses are received by **16 December 2026**. -->
 * **General UELA Information:** [UCL EPSRC Doctoral Landscape Award (UELA) Overview](https://www.ucl.ac.uk/study/doctoral-school/funding/epsrc-doctoral-funding/epsrc-prospective-doctoral-students/ucl-epsrc-doctoral-landscape-award-uela-studentships)
 * **Application Guidance PDF:** [Download UELA Applicant Guidance](https://www.ucl.ac.uk/study/sites/study/files/2026-10/UELA27-28%20-%20Guidance%20for%20applicants.pdf)
 
@@ -76,13 +76,24 @@ The PhD candidate will address three core algorithmic and systems-level challeng
 
 ---
 
-## Available EPSRC CDT in Cyber-Physical Risk Project
+### Key Application Details and CDT Guidelines
+
+* **Application Deadline:** **31 January 2027 at 23:59 (UK Time)**.
+  > *Note:* UCL is closed over the Christmas break with no email support available. <!-- Applicants are strongly advised to submit their application and ensure referee responses are received by **16 December 2026**. -->
+* **Funding and Value:** Fully funded EPSRC CDT 4-year PhD studentship covering Home tuition fees and a stipend.
+* **Eligibility:** Candidates qualifying for **UK Home Fee status**.
+* **Project Reference & Details:** [UCL EPSRC CDT in Cyber-Physical Risk Project Proposals](https://www.ucl.ac.uk/engineering/security-crime-science/study/postgraduate-research/epsrc-centre-doctoral-training-cyber-physical-risk/study-us/project-proposals)
+* **How to Apply:** Applicants should explore the project details and contact the primary supervisor ([s.saeedi@ucl.ac.uk](mailto:s.saeedi@ucl.ac.uk)) or the CDT administration team ([scs.phd@ucl.ac.uk](mailto:scs.phd@ucl.ac.uk)) directly to discuss suitability before submitting a formal application.
+
+---
+
+## Available EPSRC CDT in Cyber-Physical Risk Projects
 
 ### Project 3: 4D Object-Oriented Crime Scene Reconstruction and Simulation using Neural Scene Models
 
 * **Project Program:** EPSRC Centre for Doctoral Training (CDT) in Cyber-Physical Risk
 * **Lead Department:** Department of Computer Science / Security and Crime Science
-* **Eligibility:** Home fee status candidates only
+<!-- * **Eligibility:** Home fee status candidates only -->
 * **Research Themes:** Simulation and Interaction
 * **Supervisory Team:** Dr. Sajad Saeedi (UCL Computer Science) and Prof. Hervé Borrion (UCL Security and Crime Science)
 * **Inquiries:** [s.saeedi@ucl.ac.uk](mailto:s.saeedi@ucl.ac.uk) or [scs.phd@ucl.ac.uk](mailto:scs.phd@ucl.ac.uk)
@@ -97,15 +108,22 @@ This research will help investigators manage cyber-physical risk by linking digi
 
 ---
 
-### Key Application Details and CDT Guidelines
+### Project 4: Resilient Multi-Robot Systems under Cyber-Physical Risk
 
-* **Application Deadline:** **8 January 2027 at 12:00 noon (UK Time)**.
-  > *Note:* UCL is closed over the Christmas break with no email support available. Applicants are strongly advised to submit their application and ensure referee responses are received by **16 December 2026**.
-* **Funding and Value:** Fully funded EPSRC CDT 4-year PhD studentship covering Home tuition fees and a stipend.
-* **Eligibility:** Candidates qualifying for **UK Home Fee status**.
-* **Project Reference & Details:** [UCL EPSRC CDT in Cyber-Physical Risk Project Proposals](https://www.ucl.ac.uk/engineering/security-crime-science/study/postgraduate-research/epsrc-centre-doctoral-training-cyber-physical-risk/study-us/project-proposals)
-* **How to Apply:** Applicants should explore the project details and contact the primary supervisor ([s.saeedi@ucl.ac.uk](mailto:s.saeedi@ucl.ac.uk)) or the CDT administration team ([scs.phd@ucl.ac.uk](mailto:scs.phd@ucl.ac.uk)) directly to discuss suitability before submitting a formal application.
+* **Project Program:** EPSRC Centre for Doctoral Training (CDT) in Cyber-Physical Risk
+* **Lead Department:** Department of Computer Science / Security and Crime Science
+<!--* **Eligibility:** Home fee status candidates only-->
+* **Research Themes:** Cyber-Physical Systems, Simulation and Interaction 
+* **Supervisory Team:** Dr Sajad Saeedi (UCL Computer Science) and Dr Nilufer Tuptuk (UCL Security and Crime Science)
+* **Inquiries:** [s.saeedi@ucl.ac.uk](mailto:s.saeedi@ucl.ac.uk) or [scs.phd@ucl.ac.uk](mailto:scs.phd@ucl.ac.uk)
 
+#### Project Overview
+Autonomous robots are increasingly being deployed in safety-critical environments such as critical infrastructure, transportation, emergency response and public spaces. Multi-robot systems can provide comprehensive situational awareness by collaboratively sensing, mapping and interpreting their surroundings. However, their dependence on sensors, communication networks and shared information creates new cyber-physical vulnerabilities. A compromised sensor, disrupted communication link, manipulated observation or unreliable robot can cause incorrect information to propagate through a team, potentially leading to unsafe decisions.  
+
+#### Impact and Objectives
+This project will investigate how multi-robot systems can detect, assess and respond to cyber-physical risks while maintaining reliable situational awareness. It will develop approaches combining distributed perception, multi-robot mapping, uncertainty estimation and adaptive decision-making to assess the trustworthiness of information and enable robots to respond dynamically to changing risks. The research will contribute to resilient autonomous systems capable of operating safely when aspects of their physical or digital environment cannot be fully trusted. 
+
+---
 
 <!--
 # Open PhD Position (fully funded)
