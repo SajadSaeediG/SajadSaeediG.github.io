@@ -78,6 +78,7 @@ The PhD candidate will address three core algorithmic and systems-level challeng
 
 ### Important Funding and Application Guidelines (CDT Guidelines 2027–28)
 
+* **Funding and Value:** Tuition fees covered by EPSRC in their full scholarship, 27/28 stipend **~£30,000/year**, Research training and expenses **~£6,000** to cover project and conference travel costs.
 * **Application Deadline:** **31 January 2027 at 23:59 (UK Time)**.
   > *Note:* UCL is closed over the Christmas break with no email support available. <!-- Applicants are strongly advised to submit their application and ensure referee responses are received by **16 December 2026**. -->
 * **Funding and Value:** Fully funded EPSRC CDT 4-year PhD studentship covering Home tuition fees and a stipend.
